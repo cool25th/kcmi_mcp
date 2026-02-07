@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "kcmi-mcp": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "/Users/cool-m1-max/MyDev/automation/anti/kcmi_mcp",
+        "kcmi-mcp"
+      ]
+    }
+  }
+}
